@@ -1,8 +1,7 @@
 package segment
 
 /*
-#cgo LDFLAGS: -pthread -L/root/ffmpeg_build/lib -lavformat -lavcodec -lx265 -lstdc++ -lrt -lx264 -ldl -lvpx -lpthread -lvorbisenc -lvorbis -logg -lopus -lmp3lame -lfreetype -lfdk-aac -lz -lswresample -lavutil -lm
-#cgo CFLAGS: -I/root/ffmpeg_build/include -DUSE_H264BSF
+#cgo pkg-config: libavformat libavcodec libavutil
 
 #include <stdlib.h>
 #include <stdio.h>
